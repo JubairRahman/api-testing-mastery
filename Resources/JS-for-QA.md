@@ -66,3 +66,76 @@ users[1].company.name;
 ```
 
 This accesses properties inside objects stored within an array.
+
+# JavaScript Cheat Sheet for API Testing
+
+## Variable
+
+```javascript
+const user = pm.response.json();
+```
+
+Stores the response.
+
+---
+
+## Object
+
+Starts with:
+
+```json
+{}
+```
+
+Example:
+
+```javascript
+user.name;
+user.email;
+user.company.name;
+```
+
+Objects DO NOT use `forEach()`.
+
+---
+
+## Array
+
+Starts with:
+
+```json
+[]
+```
+
+Example:
+
+```javascript
+users[0].name;
+users[1].email;
+```
+
+Arrays use `forEach()`.
+
+Example:
+
+```javascript
+users.forEach(function (user) {
+  console.log(user.name);
+});
+```
+
+---
+
+## Rule
+
+If the response starts with:
+
+`{`
+
+→ Object
+
+If the response starts with:
+
+`[`
+
+→ Array
