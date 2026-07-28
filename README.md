@@ -86,7 +86,6 @@ The roadmap includes:
 **Jubair Rahman**
 
 QA Engineer
-
 Bangladesh
 
 ---

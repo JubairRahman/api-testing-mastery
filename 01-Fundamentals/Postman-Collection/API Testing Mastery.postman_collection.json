@@ -2,17 +2,17 @@
   "info": {
     "_postman_id": "d8261067-807d-4768-8405-36f73e30be47",
     "name": "API Testing Mastery",
-    "description": "# API Testing Mastery\n\n**Purpose: Professional API Testing practice using Postman.**\n\nTopics\n\n- REST API\n    \n- CRUD\n    \n- Authentication\n    \n- Variables\n    \n- JavaScript Tests\n    \n- Newman\n    \n- Mock Server\n    \n- Automation\n    \n\nMaintainer\n\nJubair Rahman",
+    "description": "🚀 QA API Mastery  \nTeam: API Astronauts | Environment: Development | Collection: API Testing Mastery\n\n📖 Overview  \nWelcome to the QA API Mastery workspace — a structured, hands-on learning resource designed to take you from API testing fundamentals all the way through advanced topics like authentication, test scripting, and real-world capstone projects.  \nThis workspace is organized as a progressive course, with each module (folder) building on the last. Whether you're a QA engineer leveling up your API skills or a developer learning to test APIs with Postman, this workspace has you covered.\n\n🏁 Getting Started  \nPrerequisites  \nPostman installed (desktop app recommended)  \nAccess to the QA API Mastery workspace  \nThe Development environment selected as your active environment\n\nSetup Steps  \nClone or open this workspace in Postman.  \nSelect the Development environment from the environment dropdown in the top-right corner.  \nConfigure your environment variables (see the Environment Variables section below).  \nOpen the API Testing Mastery collection and start with 01 - Fundamentals.\n\n📁 Collection Structure  \nThe API Testing Mastery collection is organized into 10 modules, each focusing on a specific area of API testing:  \n#ModuleKey Requests01\n\nFundamentals\n\nGET Users, GET Users by ID, GET Posts, GET Comments, GET Filter User by ID\n\n02\n\nPOST Requests\n\nPOST Create User, POST Create Post\n\n03\n\nPUT Requests\n\nPUT User\n\n04\n\nPATCH Requests\n\nPATCH User\n\n05\n\nDELETE Requests\n\nDELETE User\n\n06\n\nVariables\n\n(Environment & collection variable exercises)\n\n07\n\nAuthentication\n\n(Auth flows: API keys, Bearer tokens, Basic Auth)\n\n08\n\nTest Scripting\n\n(Writing automated tests with the Postman Sandbox)\n\n09\n\nCollection Runner\n\n(Running full test suites with the Collection Runner)\n\n10\n\nCapstone Project\n\n(End-to-end API testing project)\n\n🌍 Environment Variables  \nThe Development environment includes the following variables. Make sure these are configured before running requests:  \nVariableDescriptionExample ValuebaseUrl\n\nThe base URL for all API requests\n\n[https://jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com)\n\nuserId\n\nThe ID of the user to use in user-specific requests\n\n1\n\npostID\n\nThe ID of the post to use in post-specific requests\n\n1\n\ntimeout\n\nRequest timeout value in milliseconds\n\n5000\n\n⚠️ Note: Never commit sensitive values (tokens, passwords) directly into environment variables. Use Postman's secret variable type for sensitive data.\n\n▶️ Running the Collection  \nManual Run (Request by Request)  \nOpen the API Testing Mastery collection.  \nNavigate to the desired module folder.  \nClick on a request and hit Send.  \nReview the response body, status code, and test results in the response panel.\n\nAutomated Run (Collection Runner)  \nClick the ▶ Run button on the API Testing Mastery collection.  \nSelect the Development environment.  \nChoose the folders/requests you want to run.  \nSet the iteration count and delay as needed.  \nClick Run API Testing Mastery to execute.  \nReview the test results summary in the Runner output.\n\n💡 Tips & Best Practices  \nWork through modules in order — each module builds on concepts from the previous one.  \nUse the Development environment for all requests to ensure variables resolve correctly.  \nCheck the Tests tab on each request to understand what assertions are being validated.  \nUse the Console (View → Show Postman Console) to debug scripts and inspect request/response logs.  \nModule 08 - Test Scripting is especially important — mastering Postman's test sandbox (pm.\\* API) will supercharge your automation skills.  \nModule 10 - Capstone Project ties everything together — treat it as a real-world QA assignment.\n\n📬 Contact & Contributions  \nThis workspace is maintained by the API Astronauts team. If you have suggestions, improvements, or find any issues, reach out to your team admin or open a discussion in the workspace.\n\nHappy Testing! 🧪✨",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "24754876",
     "_collection_link": "https://go.postman.co/collection/24754876-d8261067-807d-4768-8405-36f73e30be47?source=collection_link"
   },
   "item": [
     {
-      "name": "Day 01",
+      "name": "01 - Fundamentals",
       "item": [
         {
-          "name": "Get Users",
+          "name": "GET - Get Users",
           "event": [
             {
               "listen": "prerequest",
@@ -29,29 +29,134 @@
               "listen": "test",
               "script": {
                 "exec": [
-                  "pm.test(\"Status code should be 200\", function () {",
-                  "    pm.response.to.have.status(200);",
-                  "});",
+                  "// const user= pm.response.json();",
                   "",
-                  "pm.test(\"Response time should be less than 1000ms\", function () {",
-                  "    pm.expect(pm.response.responseTime).to.be.below(1000);",
-                  "});",
+                  "// pm.test(\"Status code should be 200\", function () {",
+                  "//     pm.response.to.have.status(200);",
+                  "// });",
                   "",
-                  "pm.test(\"Response should be JSON\", function () {",
-                  "    pm.response.to.be.json;",
-                  "});",
+                  "// pm.test(\"Response time should be less than 1000ms\", function () {",
+                  "//     pm.expect(pm.response.responseTime).to.be.below(1000);",
+                  "// });",
+                  "",
+                  "// pm.test(\"Response should be JSON\", function () {",
+                  "//     pm.response.to.be.json;",
+                  "// });",
+                  "",
+                  "",
+                  "// pm.test(\"Users list should not be empty\", function () {",
+                  "//     pm.expect(user.length).to.be.above(0);",
+                  "// });",
+                  "",
+                  "// pm.test(\"Every user should have an ID\", function () {",
+                  "//     user.forEach(function(user) {",
+                  "//         pm.expect(user).to.have.property(\"id\");",
+                  "//     });",
+                  "// });",
+                  "",
+                  "",
+                  "// pm.test(\"Status code is 200\", function () {",
+                  "//     pm.response.to.have.status(200);",
+                  "// });",
+                  "",
+                  "// pm.test(\"Response should contains 10 users\", function(){",
+                  "//     pm.expect(user.length).to.be.eql(10)",
+                  "// });",
+                  "",
+                  "// pm.test(\"First user Name should be Leanne Graham\", function(){",
+                  "//     pm.expect(user[0].name).to.be.eql(\"Leanne Graham\")",
+                  "// });",
+                  "",
+                  "// pm.test(\"Every user should have an email Id\", function(){",
+                  "//     user.forEach(function(user){",
+                  "//         pm.expect(user.email).to.exist",
+                  "//     });",
+                  "// });",
+                  "",
+                  "// pm.test(\"Status code should be 200\",function(){",
+                  "//     pm.response.to.have.status(200)",
+                  "// });",
+                  "",
+                  "// pm.test(\"Response should contain 10 user\", function(){",
+                  "//     pm.expect(user.length).to.be.eql(10)",
+                  "// });",
+                  "",
+                  "// pm.test(\"First user's email should be Sincere@april.biz\", function(){",
+                  "//     pm.expect(user[0].email).to.be.eql(\"Sincere@april.biz\")",
+                  "// });",
+                  "",
+                  "// pm.test(\"Last user's ID should be 10\", function(){",
+                  "//     pm.expect(user[9].id).to.be.eql(10)",
+                  "// })",
+                  "",
+                  "// pm.test(\"Every user should have a username\", function(){",
+                  "//     user.forEach(function(user) {",
+                  "//         pm.expect(user.username).to.exist",
+                  "//    })",
+                  "// });",
+                  "",
+                  "// pm.test(\"Every user should have a company\", function(){",
+                  "//     user.forEach(function(user){",
+                  "//         pm.expect(user.company).to.exist",
+                  "//     })",
+                  "// });",
                   "",
                   "const users = pm.response.json();",
                   "",
-                  "pm.test(\"Users list should not be empty\", function () {",
-                  "    pm.expect(users.length).to.be.above(0);",
-                  "});",
+                  "pm.test(\"check there is 10 users\", function(){",
+                  "    pm.expect(users.length).to.equal(10);",
+                  "})",
                   "",
-                  "pm.test(\"Every user should have an ID\", function () {",
-                  "    users.forEach(user => {",
+                  "pm.test(\"Check that users has required fields\", function(){",
+                  "    users.forEach(function(user){",
                   "        pm.expect(user).to.have.property(\"id\");",
-                  "    });",
-                  "});"
+                  "        pm.expect(user.name).to.be.exist;",
+                  "        pm.expect(user.username).to.have.exist;",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"Every email contains @\", function(){",
+                  "    users.forEach(function(users){",
+                  "    pm.expect(users.email).to.include('@')",
+                  "    pm.expect(users.website).to.include('.')",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"Every website contains .\", function(){",
+                  "    users.forEach(function(users){",
+                  "        pm.expect(users.website).to.include('.')",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"Every name is not empty\", function(){",
+                  "    pm.expect(users.name).to.not.be.null;",
+                  "})",
+                  "",
+                  "pm.test(\"Every user's id is greater than 0\", function(){",
+                  "    users.forEach(function(users){",
+                  "        pm.expect(users.id).to.be.above(0)",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"Validate the first user deatails\", function(){",
+                  "    pm.expect(users[0].name).to.equal(\"Leanne Graham\")",
+                  "    pm.expect(users[0].username).to.equal(\"Bret\")",
+                  "    pm.expect(users[0].email).to.equal(\"Sincere@april.biz\")",
+                  "})",
+                  "",
+                  "pm.test(\"Verify that every user has address, company, phone, website\", function(){",
+                  "    users.forEach(function(users){",
+                  "        pm.expect(users.address).to.not.be.null;",
+                  "        pm.expect(users.company).to.not.be.null;",
+                  "        pm.expect(users.phone).to.not.be.null;",
+                  "        pm.expect(users.address.city).to.have.exist;",
+                  "        pm.expect(users.company.name).to.have.exist;",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"check the last user's ID is 10\", function(){",
+                  "    pm.expect(users[9].id).to.equal(10);",
+                  "})"
                 ],
                 "type": "text/javascript",
                 "packages": {},
@@ -91,41 +196,83 @@
           "response": []
         },
         {
-          "name": "Get Users by ID",
+          "name": "GET - Get Users by ID",
           "event": [
             {
               "listen": "test",
               "script": {
                 "exec": [
-                  "pm.test(\"Status code is 200\", function() {",
-                  "    pm.response.to.have.status(200);",
-                  "});",
+                  "// pm.test(\"Status code is 200\", function() {",
+                  "//     pm.response.to.have.status(200);",
+                  "// });",
                   "",
-                  "pm.test(\"Response shoulbe JSON\", function() {",
-                  "    pm.response.to.be.json;",
-                  "});",
+                  "// pm.test(\"Response shoulbe JSON\", function() {",
+                  "//     pm.response.to.be.json;",
+                  "// });",
                   "",
                   "const user = pm.response.json();",
                   "",
-                  "pm.test(\"User id should be 1\", function() {",
-                  "    pm.expect(user.id).to.eql(1);",
-                  "});",
+                  "// pm.test(\"User id should be 1\", function() {",
+                  "//     pm.expect(user.id).to.eql(1);",
+                  "// });",
+                  "",
+                  "// pm.test(\"User should have a name\", function() {",
+                  "//     pm.expect(user.name).to.not.be.empty;",
+                  "// });",
+                  "",
+                  "// pm.test(\"User's Email should exist\", function(){",
+                  "//     pm.expect(user.email).to.exist;",
+                  "// });",
+                  "",
+                  "// pm.test(\"User's name should be Bret\", function(){",
+                  "//     pm.expect(user.username).to.eql(\"Bret\");",
+                  "// });",
+                  "",
+                  "// pm.test(\"Company should exist\", function(){",
+                  "//     pm.expect(user.company).to.exist;",
+                  "// });",
+                  "",
+                  "// pm.test(\"User name should display\", function(){",
+                  "//     pm.expect(user.username).to.be.have;",
+                  "// })",
+                  "",
+                  "// pm.test(\"User name should display\", function(){",
+                  "//     pm.expect(user.address.city).to.be.have;",
+                  "// })",
+                  "",
+                  "",
+                  "pm.test(\"Status code is 200\", function(){",
+                  "    pm.response.to.have.status(200)",
+                  "})",
+                  "",
+                  "pm.test(\"Name is not empty\", function(){",
+                  "    pm.expect(user.name).to.not.be.empty; ",
+                  "})",
                   "",
                   "pm.test(\"User should have a name\", function() {",
                   "    pm.expect(user.name).to.not.be.empty;",
                   "});",
                   "",
-                  "pm.test(\"User's Email should exist\", function(){",
-                  "    pm.expect(user.email).to.exist;",
+                  "pm.test(\"Users' email should exist\", function(){",
+                  "    pm.expect(user.email).to.be.exist;",
                   "});",
                   "",
-                  "pm.test(\"User's name should be Bret\", function(){",
-                  "    pm.expect(user.username).to.eql(\"Bret\");",
-                  "});",
+                  "pm.test(\"City address does exist\", function(){",
+                  "    pm.expect(user.address.city).to.exist;",
+                  "})",
                   "",
-                  "pm.test(\"Company should exist\", function(){",
-                  "    pm.expect(user.company).to.exist;",
-                  "});"
+                  "pm.test(\"User name should be Leanne Graham\", function(){",
+                  "    pm.expect(user.name).to.eql(\"Leanne Graham\")",
+                  "})",
+                  "",
+                  "pm.test(\"Email should match\", function(){",
+                  "    pm.expect(user.email).to.eql(\"Sincere@april.biz\")",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"City should be Gwenborough\", function(){",
+                  "    pm.expect(user.address.city).to.eql(\"Gwenborough\")",
+                  "})"
                 ],
                 "type": "text/javascript",
                 "packages": {},
@@ -153,24 +300,49 @@
           "response": []
         },
         {
-          "name": "Get Posts",
+          "name": "GET - Get Posts",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
           "request": {
+            "auth": {
+              "type": "noauth"
+            },
             "method": "GET",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
             "url": {
-              "raw": "https://jsonplaceholder.typicode.com",
-              "protocol": "https",
+              "raw": "{{baseUrl}}/posts?_sort=id&_order=desc",
               "host": [
-                "jsonplaceholder",
-                "typicode",
-                "com"
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts"
+              ],
+              "query": [
+                {
+                  "key": "_sort",
+                  "value": "id"
+                },
+                {
+                  "key": "_limit",
+                  "value": "3",
+                  "disabled": true
+                },
+                {
+                  "key": "_order",
+                  "value": "desc"
+                }
               ]
             }
           },
           "response": []
         },
         {
-          "name": "Get Comments",
+          "name": "GET - Get Comments",
           "request": {
             "auth": {
               "type": "noauth"
@@ -178,19 +350,58 @@
             "method": "GET",
             "header": [],
             "url": {
-              "raw": "https://jsonplaceholder.typicode.com",
-              "protocol": "https",
+              "raw": "{{baseUrl}}/comments",
               "host": [
-                "jsonplaceholder",
-                "typicode",
-                "com"
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "comments"
               ]
             }
           },
           "response": []
         },
         {
-          "name": "Create User",
+          "name": "GET - Filter User by ID",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/?id=1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "02 - POST Requests",
+      "item": [
+        {
+          "name": "POST - Create User",
           "request": {
             "auth": {
               "type": "noauth"
@@ -198,6 +409,37 @@
             "method": "POST",
             "header": [],
             "url": {
+              "raw": "{{baseUrl}}/users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST - Create Post",
+          "request": {
+            "method": "GET",
+            "header": []
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "03 - PUT Requests",
+      "item": [
+        {
+          "name": "PUT - Put User",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
               "raw": "https://jsonplaceholder.typicode.com",
               "protocol": "https",
               "host": [
@@ -208,7 +450,12 @@
             }
           },
           "response": []
-        },
+        }
+      ]
+    },
+    {
+      "name": "04 - PATCH Requests",
+      "item": [
         {
           "name": "Patch User",
           "request": {
@@ -225,24 +472,12 @@
             }
           },
           "response": []
-        },
-        {
-          "name": "Update User",
-          "request": {
-            "method": "PUT",
-            "header": [],
-            "url": {
-              "raw": "https://jsonplaceholder.typicode.com",
-              "protocol": "https",
-              "host": [
-                "jsonplaceholder",
-                "typicode",
-                "com"
-              ]
-            }
-          },
-          "response": []
-        },
+        }
+      ]
+    },
+    {
+      "name": "05 - DELETE Requests",
+      "item": [
         {
           "name": "Delete User",
           "request": {
@@ -261,6 +496,26 @@
           "response": []
         }
       ]
+    },
+    {
+      "name": "06 - Variables",
+      "item": []
+    },
+    {
+      "name": "07 - Authentication",
+      "item": []
+    },
+    {
+      "name": "08 - Test Scripting",
+      "item": []
+    },
+    {
+      "name": "09 - Collection Runner",
+      "item": []
+    },
+    {
+      "name": "10 - Capstone Project",
+      "item": []
     }
   ],
   "event": [
