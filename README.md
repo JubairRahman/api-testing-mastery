@@ -64,12 +64,20 @@ The roadmap includes:
 
 ---
 
-## 📅 Progress
+## Progress
 
-| Day    | Topic              | Status |
-| ------ | ------------------ | ------ |
-| Day 01 | HTTP & GET Request | ✅     |
-| Day 02 | GET by ID          | ⏳     |
+| Day    | Topic                                 | Status |
+| ------ | ------------------------------------- | ------ |
+| Day 01 | HTTP Basics                           | ✅     |
+| Day 02 | Resources & Path Parameters           | ✅     |
+| Day 03 | Query Parameters & JavaScript Objects | ✅     |
+| Day 04 | Arrays, Loops & Dynamic Validation    | ✅     |
+| Day 05 | POST Requests                         | ⏳     |
+| Day 06 | PUT & PATCH                           | ⏳     |
+| Day 07 | DELETE                                | ⏳     |
+| Day 08 | Authentication                        | ⏳     |
+| Day 09 | Environment Variables                 | ⏳     |
+| Day 10 | Newman                                | ⏳     |
 
 ---
 
