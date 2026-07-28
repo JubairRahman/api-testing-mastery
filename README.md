@@ -72,7 +72,7 @@ The roadmap includes:
 | Day 02 | Resources & Path Parameters           | ✅     |
 | Day 03 | Query Parameters & JavaScript Objects | ✅     |
 | Day 04 | Arrays, Loops & Dynamic Validation    | ✅     |
-| Day 05 | POST Requests                         | ⏳     |
+| Day 05 | POST Requests                         | ✅     |
 | Day 06 | PUT & PATCH                           | ⏳     |
 | Day 07 | DELETE                                | ⏳     |
 | Day 08 | Authentication                        | ⏳     |
@@ -80,6 +80,8 @@ The roadmap includes:
 | Day 10 | Newman                                | ⏳     |
 
 ---
+
+s
 
 ## 👨‍💻 Author
 
