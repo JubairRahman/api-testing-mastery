@@ -231,3 +231,143 @@ Key-Value Pairs
 
 - `/users` returns a collection (array).
 - `/users/1` returns a single resource object.
+
+# Exercise - Day 03
+
+## Tasks Completed
+
+- Parsed JSON Responses
+- Accessed Object Properties
+- Accessed Nested Objects
+- Accessed Arrays
+- Wrote Basic Assertions
+
+---
+
+## Skills Practiced
+
+- pm.response.json()
+- pm.expect()
+- pm.test()
+- Objects
+- Arrays
+
+---
+
+## Outcome
+
+Successfully validated JSON responses using JavaScript assertions.
+
+# Exercise - Day 04
+
+## Tasks Completed
+
+- Validate Response Length
+- Validate User Information
+- Validate Nested Objects
+- Validate Company Details
+- Validate Email Format
+- Validate Website Format
+
+---
+
+## Skills Practiced
+
+- forEach()
+- Array Iteration
+- Nested Object Validation
+- Response Validation
+
+---
+
+## Outcome
+
+Successfully validated multiple users using automated assertions.
+
+# Exercise - Day 05
+
+## Tasks Completed
+
+- Create POST Request
+- Validate Status Code
+- Validate Response Body
+- Validate Generated ID
+- Learn JSONPlaceholder Limitations
+
+---
+
+## Skills Practiced
+
+- POST Method
+- Response Validation
+- Status Code Validation
+- Dynamic Request Body
+
+---
+
+## Outcome
+
+Successfully created resources and validated API responses.
+
+# Exercise - Day 06
+
+## Tasks Completed
+
+- Generate Random Employee Data
+- Use Dynamic Variables
+- Save Environment Variables
+- Create Pre-request Scripts
+- Validate Generated Data
+
+---
+
+## Skills Practiced
+
+- pm.environment.set()
+- Random Data Generation
+- JavaScript Variables
+- Template Literals
+
+---
+
+## Outcome
+
+Successfully automated request data generation using Postman.
+
+# Exercise - Day 07
+
+## Tasks Completed
+
+### Positive Testing
+
+- Login API
+- Save Access Token
+- Save Refresh Token
+- Access Protected Endpoint
+- Validate User Information
+
+---
+
+### Negative Testing
+
+- Invalid Token
+- Empty Token
+- Missing Authorization
+- Invalid Login Credentials
+
+---
+
+## Skills Practiced
+
+- Authentication Testing
+- Authorization
+- Bearer Token
+- Environment Variables
+- Positive Testing
+- Negative Testing
+
+---
+
+## Outcome
+
+Successfully implemented a complete authentication workflow using Postman.
