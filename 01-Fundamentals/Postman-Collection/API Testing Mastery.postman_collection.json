@@ -2,7 +2,7 @@
   "info": {
     "_postman_id": "d8261067-807d-4768-8405-36f73e30be47",
     "name": "API Testing Mastery",
-    "description": "🚀 QA API Mastery  \nTeam: API Astronauts | Environment: Development | Collection: API Testing Mastery\n\n📖 Overview  \nWelcome to the QA API Mastery workspace — a structured, hands-on learning resource designed to take you from API testing fundamentals all the way through advanced topics like authentication, test scripting, and real-world capstone projects.  \nThis workspace is organized as a progressive course, with each module (folder) building on the last. Whether you're a QA engineer leveling up your API skills or a developer learning to test APIs with Postman, this workspace has you covered.\n\n🏁 Getting Started  \nPrerequisites  \nPostman installed (desktop app recommended)  \nAccess to the QA API Mastery workspace  \nThe Development environment selected as your active environment\n\nSetup Steps  \nClone or open this workspace in Postman.  \nSelect the Development environment from the environment dropdown in the top-right corner.  \nConfigure your environment variables (see the Environment Variables section below).  \nOpen the API Testing Mastery collection and start with 01 - Fundamentals.\n\n📁 Collection Structure  \nThe API Testing Mastery collection is organized into 10 modules, each focusing on a specific area of API testing:  \n#ModuleKey Requests01\n\nFundamentals\n\nGET Users, GET Users by ID, GET Posts, GET Comments, GET Filter User by ID\n\n02\n\nPOST Requests\n\nPOST Create User, POST Create Post\n\n03\n\nPUT Requests\n\nPUT User\n\n04\n\nPATCH Requests\n\nPATCH User\n\n05\n\nDELETE Requests\n\nDELETE User\n\n06\n\nVariables\n\n(Environment & collection variable exercises)\n\n07\n\nAuthentication\n\n(Auth flows: API keys, Bearer tokens, Basic Auth)\n\n08\n\nTest Scripting\n\n(Writing automated tests with the Postman Sandbox)\n\n09\n\nCollection Runner\n\n(Running full test suites with the Collection Runner)\n\n10\n\nCapstone Project\n\n(End-to-end API testing project)\n\n🌍 Environment Variables  \nThe Development environment includes the following variables. Make sure these are configured before running requests:  \nVariableDescriptionExample ValuebaseUrl\n\nThe base URL for all API requests\n\n[https://jsonplaceholder.typicode.com](https://jsonplaceholder.typicode.com)\n\nuserId\n\nThe ID of the user to use in user-specific requests\n\n1\n\npostID\n\nThe ID of the post to use in post-specific requests\n\n1\n\ntimeout\n\nRequest timeout value in milliseconds\n\n5000\n\n⚠️ Note: Never commit sensitive values (tokens, passwords) directly into environment variables. Use Postman's secret variable type for sensitive data.\n\n▶️ Running the Collection  \nManual Run (Request by Request)  \nOpen the API Testing Mastery collection.  \nNavigate to the desired module folder.  \nClick on a request and hit Send.  \nReview the response body, status code, and test results in the response panel.\n\nAutomated Run (Collection Runner)  \nClick the ▶ Run button on the API Testing Mastery collection.  \nSelect the Development environment.  \nChoose the folders/requests you want to run.  \nSet the iteration count and delay as needed.  \nClick Run API Testing Mastery to execute.  \nReview the test results summary in the Runner output.\n\n💡 Tips & Best Practices  \nWork through modules in order — each module builds on concepts from the previous one.  \nUse the Development environment for all requests to ensure variables resolve correctly.  \nCheck the Tests tab on each request to understand what assertions are being validated.  \nUse the Console (View → Show Postman Console) to debug scripts and inspect request/response logs.  \nModule 08 - Test Scripting is especially important — mastering Postman's test sandbox (pm.\\* API) will supercharge your automation skills.  \nModule 10 - Capstone Project ties everything together — treat it as a real-world QA assignment.\n\n📬 Contact & Contributions  \nThis workspace is maintained by the API Astronauts team. If you have suggestions, improvements, or find any issues, reach out to your team admin or open a discussion in the workspace.\n\nHappy Testing! 🧪✨",
+    "description": "# 🚀 QA API Mastery\n\n**Team:** API Astronauts | **Environment:** Development | **Collection:** API Testing Mastery\n\n---\n\n## 📖 Overview\n\nWelcome to the **QA API Mastery** workspace — a structured, hands-on learning resource designed to take you from API testing fundamentals all the way through advanced topics like authentication, test scripting, and real-world capstone projects.\n\nThis workspace is organized as a progressive course, with each module (folder) building on the last. Whether you're a QA engineer leveling up your API skills or a developer learning to test APIs with Postman, this workspace has you covered.\n\n---\n\n## 🏁 Getting Started\n\n### Prerequisites\n- Postman installed (desktop app recommended)\n- Access to the QA API Mastery workspace\n- The **Development** environment selected as your active environment\n\n### Setup Steps\n1. Clone or open this workspace in Postman.\n2. Select the **Development** environment from the environment dropdown in the top-right corner.\n3. Configure your environment variables (see the Environment Variables section below).\n4. Open the **API Testing Mastery** collection and start with `01 - Fundamentals`.\n\n---\n\n## 📁 Collection Structure\n\nThe **API Testing Mastery** collection is organized into 10 modules, each focusing on a specific area of API testing:\n\n| #  | Module              | Key Requests                                                                 |\n|----|---------------------|------------------------------------------------------------------------------|\n| 01 | Fundamentals        | GET Users, GET Users by ID, GET Posts, GET Comments, GET Filter User by ID   |\n| 02 | POST Requests       | POST Create User, POST Create Post                                           |\n| 03 | PUT Requests        | PUT User                                                                     |\n| 04 | PATCH Requests      | PATCH User                                                                   |\n| 05 | DELETE Requests     | DELETE User                                                                  |\n| 06 | Variables           | Environment & collection variable exercises                                  |\n| 07 | Authentication      | Auth flows: API keys, Bearer tokens, Basic Auth                              |\n| 08 | Test Scripting      | Writing automated tests with the Postman Sandbox                             |\n| 09 | Collection Runner   | Running full test suites with the Collection Runner                          |\n| 10 | Capstone Project    | End-to-end API testing project                                               |\n\n---\n\n## 🌍 Environment Variables\n\nThe **Development** environment includes the following variables. Make sure these are configured before running requests:\n\n| Variable  | Description                                      | Example Value                                      |\n|-----------|--------------------------------------------------|----------------------------------------------------|\n| `baseUrl` | The base URL for all API requests                | https://jsonplaceholder.typicode.com               |\n| `userId`  | The ID of the user to use in user-specific requests | `1`                                              |\n| `postID`  | The ID of the post to use in post-specific requests | `1`                                              |\n| `timeout` | Request timeout value in milliseconds            | `5000`                                             |\n\n> ⚠️ **Note:** Never commit sensitive values (tokens, passwords) directly into environment variables. Use Postman's secret variable type for sensitive data.\n\n---\n\n## ▶️ Running the Collection\n\n### Manual Run (Request by Request)\n1. Open the **API Testing Mastery** collection.\n2. Navigate to the desired module folder.\n3. Click on a request and hit **Send**.\n4. Review the response body, status code, and test results in the response panel.\n\n### Automated Run (Collection Runner)\n1. Click the **▶ Run** button on the **API Testing Mastery** collection.\n2. Select the **Development** environment.\n3. Choose the folders/requests you want to run.\n4. Set the iteration count and delay as needed.\n5. Click **Run API Testing Mastery** to execute.\n6. Review the test results summary in the Runner output.\n\n---\n\n## 💡 Tips & Best Practices\n\n- Work through modules in order — each module builds on concepts from the previous one.\n- Use the **Development** environment for all requests to ensure variables resolve correctly.\n- Check the **Tests** tab on each request to understand what assertions are being validated.\n- Use the **Console** (View → Show Postman Console) to debug scripts and inspect request/response logs.\n- **Module 08 - Test Scripting** is especially important — mastering Postman's test sandbox (`pm.*` API) will supercharge your automation skills.\n- **Module 10 - Capstone Project** ties everything together — treat it as a real-world QA assignment.\n\n---\n\n## 📬 Contact & Contributions\n\nThis workspace is maintained by the **API Astronauts** team. If you have suggestions, improvements, or find any issues, reach out to your team admin or open a discussion in the workspace.\n\n**Happy Testing!** 🧪✨",
     "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
     "_exporter_id": "24754876",
     "_collection_link": "https://go.postman.co/collection/24754876-d8261067-807d-4768-8405-36f73e30be47?source=collection_link"
@@ -401,20 +401,72 @@
       "name": "02 - POST Requests",
       "item": [
         {
-          "name": "POST - Create User",
+          "name": "POST - Create Post",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code should be 201 created\", function(){",
+                  "    pm.response.to.have.status(201);",
+                  "})",
+                  "",
+                  "const post = pm.response.json();",
+                  "",
+                  "pm.test(\"Response should contain an Id\", function(){",
+                  "    pm.expect(post.id).to.not.be.null;",
+                  "})",
+                  "",
+                  "pm.test(\"Title should contain 'Learning API Testing' string\", function(){",
+                  "    pm.expect(post.title).to.include(\"Learning API Testing\");",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"userId should be 1\", function(){",
+                  "    pm.expect(post.userId).to.eql(1);",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"Body should not be empty\", function(){",
+                  "    pm.expect(post.body).to.not.be.empty;",
+                  "})",
+                  "",
+                  "// saving data",
+                  "",
+                  "pm.environment.set(\"postId\",post.id);",
+                  "",
+                  "pm.test(\"Save Post ID\", function(){",
+                  "    pm.environment.set(\"postId\",post.id);",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
           "request": {
             "auth": {
               "type": "noauth"
             },
             "method": "POST",
             "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"title\": \"Learning API Testing\",\n    \"body\": \"Practicing POST requests with Postman\",\n    \"userId\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
             "url": {
-              "raw": "{{baseUrl}}/users/",
+              "raw": "{{baseUrl}}/posts/",
               "host": [
                 "{{baseUrl}}"
               ],
               "path": [
-                "users",
+                "posts",
                 ""
               ]
             }
@@ -422,14 +474,181 @@
           "response": []
         },
         {
-          "name": "POST - Create Post",
+          "name": "POST - Create Post Pract",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const post = pm.response.json();",
+                  "",
+                  "pm.test(\"Title is exactly 'My Second API Test\", function () {",
+                  "    pm.expect(post.title).to.eql(\"My Second API Test\");",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"Body is not empty\", function(){",
+                  "    pm.expect(post.body).to.not.eql(\" \") ",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"ID is greater than 100\", function(){",
+                  "    pm.expect(post.id).to.be.above(100)",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
           "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "\n{\n    \"title\": \"My Second API Test\",\n    \"body\": \"Testing another resource creation\",\n    \"userId\": 5\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/posts/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET - Get Created Post",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
             "method": "GET",
-            "header": []
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/posts/{{postId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                "{{postId}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST - Create Dynamic Post",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "\n{   \n    \"FirstName\": \"{{$randomFirstName}}\",\n    \"LastName\": \"{{$randomLastName}}\",\n    \"Email\": \"{{$randomEmail}}\",\n    \"PhoneNumber\": \"{{$randomPhoneNumber}}\",\n    \"address\": \"{{$randomStreetAddress}}\",\n    \"city\": \"{{$randomCity}}\",\n    \"country\": \"{{$randomCountry}}\",\n    \"Timestamp\": \"{{$timestamp}}\",\n    \"guid\": \"{{$guid}}\",\n    \"title\": \"{{$randomJobTitle}}\",\n    \"body\": \"{{$randomLoremSentence}}\",\n    \"userId\": {{$randomInt}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/posts/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST - Create Employee",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "exec": [
+                  "const randomNumber = Math.floor(Math.random() * 10000);",
+                  "const departments = ['HR', 'Finance', 'IT', 'Marketing', 'Sales'];",
+                  "const employeeDepartment = departments[Math.floor(Math.random() * departments.length)];",
+                  "",
+                  "const employeeSalary = Math.floor(Math.random()* 50000) + 30000;",
+                  "",
+                  "const employeeJoinDate = new Date().toISOString().split(\"T\") [0];",
+                  "",
+                  "const employeeId = `EMP-${randomNumber}`;",
+                  "const employeeName = `Employee-${employeeDepartment}-${randomNumber}`;",
+                  "const employeeEmail = `employee${randomNumber}@test.com`;",
+                  "// const employeeDepartment = `employeeDepartment${randomDepartment}`;",
+                  "// const employeeSalary = `employeeSalary${randomSalary}`;",
+                  "// const employeeJoinDate = `JoinDate${randomTimestamp}`;",
+                  "",
+                  "",
+                  "pm.environment.set(\"employeeId\", employeeId);",
+                  "pm.environment.set(\"employeeName\", employeeName);",
+                  "pm.environment.set(\"employeeEmail\", employeeEmail);",
+                  "pm.environment.set(\"employeeDepartment\", employeeDepartment);",
+                  "pm.environment.set(\"employeeSalary\", employeeSalary);",
+                  "pm.environment.set(\"employeeJoinDate\",employeeJoinDate);",
+                  "",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"employeeId\": \"{{employeeId}}\",\n    \"name\": \"{{employeeName}}\",\n    \"email\": \"{{employeeEmail}}\",\n    \"department\": \"{{employeeDepartment}}\",\n    \"salary\": \"{{employeeSalary}}\",\n    \"joinDate\": \"{{employeeJoinDate}}\"\n}\n\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/posts/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                ""
+              ]
+            }
           },
           "response": []
         }
-      ]
+      ],
+      "description": "# 🧠 QA Mindset\n\nWhen testing a POST request, always ask yourself:\n\n- Was the resource created?\n- Was the correct status code returned?\n- Is every field returned correctly?\n- Is an ID generated?\n- Is the response valid JSON?\n- What happens with invalid input?\n\nThese questions become second nature with practice.\n\n## Simple Comparison\n\n| GET                      | POST                          |\n| ------------------------ | ----------------------------- |\n| Read data                | Create data                   |\n| No request body          | Request body required         |\n| Safe                     | Changes server data           |\n| Usually returns `200 OK` | Usually returns `201 Created` |\n"
     },
     {
       "name": "03 - PUT Requests",
@@ -516,6 +735,49 @@
     {
       "name": "10 - Capstone Project",
       "item": []
+    },
+    {
+      "name": "New Request",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "console.log (\"Trainer:\", pm.collectionVariables.get(\"trainer\"));",
+              "console.log(\"Student:\", pm.collectionVariables.get(\"executer\"));",
+              "console.log(\"Course:\", pm.collectionVariables.get(\"course\"));"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"employeeId\": \"{{employeeId}}\",\n    \"name\": \"{{employeeName}}\",\n    \"email\": \"{{employeeEmail}}\",\n    \"department\": \"{{employeeDepartment}}\",\n    \"salary\": \"{{employeeSalary}}\",\n    \"joinDate\": \"{{employeeJoinDate}}\"\n}\n\n"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/posts/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "posts",
+            ""
+          ]
+        }
+      },
+      "response": []
     }
   ],
   "event": [
@@ -549,6 +811,18 @@
     },
     {
       "key": "project",
+      "value": ""
+    },
+    {
+      "key": "trainer",
+      "value": ""
+    },
+    {
+      "key": "executer",
+      "value": ""
+    },
+    {
+      "key": "course",
       "value": ""
     }
   ]
