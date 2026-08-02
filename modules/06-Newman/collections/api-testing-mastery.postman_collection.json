@@ -1,0 +1,1080 @@
+{
+  "info": {
+    "_postman_id": "d8261067-807d-4768-8405-36f73e30be47",
+    "name": "API Testing Mastery",
+    "description": "# 🚀 QA API Mastery\n\n**Team:** API Astronauts | **Environment:** Development | **Collection:** API Testing Mastery\n\n---\n\n## 📖 Overview\n\nWelcome to the **QA API Mastery** workspace — a structured, hands-on learning resource designed to take you from API testing fundamentals all the way through advanced topics like authentication, test scripting, and real-world capstone projects.\n\nThis workspace is organized as a progressive course, with each module (folder) building on the last. Whether you're a QA engineer leveling up your API skills or a developer learning to test APIs with Postman, this workspace has you covered.\n\n---\n\n## 🏁 Getting Started\n\n### Prerequisites\n- Postman installed (desktop app recommended)\n- Access to the QA API Mastery workspace\n- The **Development** environment selected as your active environment\n\n### Setup Steps\n1. Clone or open this workspace in Postman.\n2. Select the **Development** environment from the environment dropdown in the top-right corner.\n3. Configure your environment variables (see the Environment Variables section below).\n4. Open the **API Testing Mastery** collection and start with `01 - Fundamentals`.\n\n---\n\n## 📁 Collection Structure\n\nThe **API Testing Mastery** collection is organized into 10 modules, each focusing on a specific area of API testing:\n\n| #  | Module              | Key Requests                                                                 |\n|----|---------------------|------------------------------------------------------------------------------|\n| 01 | Fundamentals        | GET Users, GET Users by ID, GET Posts, GET Comments, GET Filter User by ID   |\n| 02 | POST Requests       | POST Create User, POST Create Post                                           |\n| 03 | PUT Requests        | PUT User                                                                     |\n| 04 | PATCH Requests      | PATCH User                                                                   |\n| 05 | DELETE Requests     | DELETE User                                                                  |\n| 06 | Variables           | Environment & collection variable exercises                                  |\n| 07 | Authentication      | Auth flows: API keys, Bearer tokens, Basic Auth                              |\n| 08 | Test Scripting      | Writing automated tests with the Postman Sandbox                             |\n| 09 | Collection Runner   | Running full test suites with the Collection Runner                          |\n| 10 | Capstone Project    | End-to-end API testing project                                               |\n\n---\n\n## 🌍 Environment Variables\n\nThe **Development** environment includes the following variables. Make sure these are configured before running requests:\n\n| Variable  | Description                                      | Example Value                                      |\n|-----------|--------------------------------------------------|----------------------------------------------------|\n| `baseUrl` | The base URL for all API requests                | https://jsonplaceholder.typicode.com               |\n| `userId`  | The ID of the user to use in user-specific requests | `1`                                              |\n| `postID`  | The ID of the post to use in post-specific requests | `1`                                              |\n| `timeout` | Request timeout value in milliseconds            | `5000`                                             |\n\n> ⚠️ **Note:** Never commit sensitive values (tokens, passwords) directly into environment variables. Use Postman's secret variable type for sensitive data.\n\n---\n\n## ▶️ Running the Collection\n\n### Manual Run (Request by Request)\n1. Open the **API Testing Mastery** collection.\n2. Navigate to the desired module folder.\n3. Click on a request and hit **Send**.\n4. Review the response body, status code, and test results in the response panel.\n\n### Automated Run (Collection Runner)\n1. Click the **▶ Run** button on the **API Testing Mastery** collection.\n2. Select the **Development** environment.\n3. Choose the folders/requests you want to run.\n4. Set the iteration count and delay as needed.\n5. Click **Run API Testing Mastery** to execute.\n6. Review the test results summary in the Runner output.\n\n---\n\n## 💡 Tips & Best Practices\n\n- Work through modules in order — each module builds on concepts from the previous one.\n- Use the **Development** environment for all requests to ensure variables resolve correctly.\n- Check the **Tests** tab on each request to understand what assertions are being validated.\n- Use the **Console** (View → Show Postman Console) to debug scripts and inspect request/response logs.\n- **Module 08 - Test Scripting** is especially important — mastering Postman's test sandbox (`pm.*` API) will supercharge your automation skills.\n- **Module 10 - Capstone Project** ties everything together — treat it as a real-world QA assignment.\n\n---\n\n## 📬 Contact & Contributions\n\nThis workspace is maintained by the **API Astronauts** team. If you have suggestions, improvements, or find any issues, reach out to your team admin or open a discussion in the workspace.\n\n**Happy Testing!** 🧪✨",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "24754876"
+  },
+  "item": [
+    {
+      "name": "01 - Fundamentals",
+      "item": [
+        {
+          "name": "GET - Get Users",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "// const user= pm.response.json();",
+                  "",
+                  "// pm.test(\"Status code should be 200\", function () {",
+                  "//     pm.response.to.have.status(200);",
+                  "// });",
+                  "",
+                  "// pm.test(\"Response time should be less than 1000ms\", function () {",
+                  "//     pm.expect(pm.response.responseTime).to.be.below(1000);",
+                  "// });",
+                  "",
+                  "// pm.test(\"Response should be JSON\", function () {",
+                  "//     pm.response.to.be.json;",
+                  "// });",
+                  "",
+                  "",
+                  "// pm.test(\"Users list should not be empty\", function () {",
+                  "//     pm.expect(user.length).to.be.above(0);",
+                  "// });",
+                  "",
+                  "// pm.test(\"Every user should have an ID\", function () {",
+                  "//     user.forEach(function(user) {",
+                  "//         pm.expect(user).to.have.property(\"id\");",
+                  "//     });",
+                  "// });",
+                  "",
+                  "",
+                  "// pm.test(\"Status code is 200\", function () {",
+                  "//     pm.response.to.have.status(200);",
+                  "// });",
+                  "",
+                  "// pm.test(\"Response should contains 10 users\", function(){",
+                  "//     pm.expect(user.length).to.be.eql(10)",
+                  "// });",
+                  "",
+                  "// pm.test(\"First user Name should be Leanne Graham\", function(){",
+                  "//     pm.expect(user[0].name).to.be.eql(\"Leanne Graham\")",
+                  "// });",
+                  "",
+                  "// pm.test(\"Every user should have an email Id\", function(){",
+                  "//     user.forEach(function(user){",
+                  "//         pm.expect(user.email).to.exist",
+                  "//     });",
+                  "// });",
+                  "",
+                  "// pm.test(\"Status code should be 200\",function(){",
+                  "//     pm.response.to.have.status(200)",
+                  "// });",
+                  "",
+                  "// pm.test(\"Response should contain 10 user\", function(){",
+                  "//     pm.expect(user.length).to.be.eql(10)",
+                  "// });",
+                  "",
+                  "// pm.test(\"First user's email should be Sincere@april.biz\", function(){",
+                  "//     pm.expect(user[0].email).to.be.eql(\"Sincere@april.biz\")",
+                  "// });",
+                  "",
+                  "// pm.test(\"Last user's ID should be 10\", function(){",
+                  "//     pm.expect(user[9].id).to.be.eql(10)",
+                  "// })",
+                  "",
+                  "// pm.test(\"Every user should have a username\", function(){",
+                  "//     user.forEach(function(user) {",
+                  "//         pm.expect(user.username).to.exist",
+                  "//    })",
+                  "// });",
+                  "",
+                  "// pm.test(\"Every user should have a company\", function(){",
+                  "//     user.forEach(function(user){",
+                  "//         pm.expect(user.company).to.exist",
+                  "//     })",
+                  "// });",
+                  "",
+                  "const users = pm.response.json();",
+                  "",
+                  "pm.test(\"check there is 10 users\", function(){",
+                  "    pm.expect(users.length).to.equal(10);",
+                  "})",
+                  "",
+                  "pm.test(\"Check that users has required fields\", function(){",
+                  "    users.forEach(function(user){",
+                  "        pm.expect(user).to.have.property(\"id\");",
+                  "        pm.expect(user.name).to.be.exist;",
+                  "        pm.expect(user.username).to.have.exist;",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"Every email contains @\", function(){",
+                  "    users.forEach(function(users){",
+                  "    pm.expect(users.email).to.include('@')",
+                  "    pm.expect(users.website).to.include('.')",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"Every website contains .\", function(){",
+                  "    users.forEach(function(users){",
+                  "        pm.expect(users.website).to.include('.')",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"Every name is not empty\", function(){",
+                  "    pm.expect(users.name).to.not.be.null;",
+                  "})",
+                  "",
+                  "pm.test(\"Every user's id is greater than 0\", function(){",
+                  "    users.forEach(function(users){",
+                  "        pm.expect(users.id).to.be.above(0)",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"Validate the first user deatails\", function(){",
+                  "    pm.expect(users[0].name).to.equal(\"Leanne Graham\")",
+                  "    pm.expect(users[0].username).to.equal(\"Bret\")",
+                  "    pm.expect(users[0].email).to.equal(\"Sincere@april.biz\")",
+                  "})",
+                  "",
+                  "pm.test(\"Verify that every user has address, company, phone, website\", function(){",
+                  "    users.forEach(function(users){",
+                  "        pm.expect(users.address).to.not.be.null;",
+                  "        pm.expect(users.company).to.not.be.null;",
+                  "        pm.expect(users.phone).to.not.be.null;",
+                  "        pm.expect(users.address.city).to.have.exist;",
+                  "        pm.expect(users.company.name).to.have.exist;",
+                  "    })",
+                  "})",
+                  "",
+                  "pm.test(\"check the last user's ID is 10\", function(){",
+                  "    pm.expect(users[9].id).to.equal(10);",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET - Get Users by ID",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "// pm.test(\"Status code is 200\", function() {",
+                  "//     pm.response.to.have.status(200);",
+                  "// });",
+                  "",
+                  "// pm.test(\"Response shoulbe JSON\", function() {",
+                  "//     pm.response.to.be.json;",
+                  "// });",
+                  "",
+                  "const user = pm.response.json();",
+                  "",
+                  "// pm.test(\"User id should be 1\", function() {",
+                  "//     pm.expect(user.id).to.eql(1);",
+                  "// });",
+                  "",
+                  "// pm.test(\"User should have a name\", function() {",
+                  "//     pm.expect(user.name).to.not.be.empty;",
+                  "// });",
+                  "",
+                  "// pm.test(\"User's Email should exist\", function(){",
+                  "//     pm.expect(user.email).to.exist;",
+                  "// });",
+                  "",
+                  "// pm.test(\"User's name should be Bret\", function(){",
+                  "//     pm.expect(user.username).to.eql(\"Bret\");",
+                  "// });",
+                  "",
+                  "// pm.test(\"Company should exist\", function(){",
+                  "//     pm.expect(user.company).to.exist;",
+                  "// });",
+                  "",
+                  "// pm.test(\"User name should display\", function(){",
+                  "//     pm.expect(user.username).to.be.have;",
+                  "// })",
+                  "",
+                  "// pm.test(\"User name should display\", function(){",
+                  "//     pm.expect(user.address.city).to.be.have;",
+                  "// })",
+                  "",
+                  "",
+                  "pm.test(\"Status code is 200\", function(){",
+                  "    pm.response.to.have.status(200)",
+                  "})",
+                  "",
+                  "pm.test(\"Name is not empty\", function(){",
+                  "    pm.expect(user.name).to.not.be.empty; ",
+                  "})",
+                  "",
+                  "pm.test(\"User should have a name\", function() {",
+                  "    pm.expect(user.name).to.not.be.empty;",
+                  "});",
+                  "",
+                  "pm.test(\"Users' email should exist\", function(){",
+                  "    pm.expect(user.email).to.be.exist;",
+                  "});",
+                  "",
+                  "pm.test(\"City address does exist\", function(){",
+                  "    pm.expect(user.address.city).to.exist;",
+                  "})",
+                  "",
+                  "pm.test(\"User name should be Leanne Graham\", function(){",
+                  "    pm.expect(user.name).to.eql(\"Leanne Graham\")",
+                  "})",
+                  "",
+                  "pm.test(\"Email should match\", function(){",
+                  "    pm.expect(user.email).to.eql(\"Sincere@april.biz\")",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"City should be Gwenborough\", function(){",
+                  "    pm.expect(user.address.city).to.eql(\"Gwenborough\")",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/users/{{userId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                "{{userId}}"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET - Get Posts",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{baseUrl}}/posts?_sort=id&_order=desc",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts"
+              ],
+              "query": [
+                {
+                  "key": "_sort",
+                  "value": "id"
+                },
+                {
+                  "key": "_limit",
+                  "value": "3",
+                  "disabled": true
+                },
+                {
+                  "key": "_order",
+                  "value": "desc"
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET - Get Comments",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/comments",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "comments"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET - Filter User by ID",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": ""
+            },
+            "url": {
+              "raw": "{{baseUrl}}/users/?id=1",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "users",
+                ""
+              ],
+              "query": [
+                {
+                  "key": "id",
+                  "value": "1"
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "02 - POST Requests",
+      "item": [
+        {
+          "name": "POST - Create Post",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test(\"Status code should be 201 created\", function(){",
+                  "    pm.response.to.have.status(201);",
+                  "})",
+                  "",
+                  "const post = pm.response.json();",
+                  "",
+                  "pm.test(\"Response should contain an Id\", function(){",
+                  "    pm.expect(post.id).to.not.be.null;",
+                  "})",
+                  "",
+                  "pm.test(\"Title should contain 'Learning API Testing' string\", function(){",
+                  "    pm.expect(post.title).to.include(\"Learning API Testing\");",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"userId should be 1\", function(){",
+                  "    pm.expect(post.userId).to.eql(1);",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"Body should not be empty\", function(){",
+                  "    pm.expect(post.body).to.not.be.empty;",
+                  "})",
+                  "",
+                  "// saving data",
+                  "",
+                  "pm.environment.set(\"postId\",post.id);",
+                  "",
+                  "pm.test(\"Save Post ID\", function(){",
+                  "    pm.environment.set(\"postId\",post.id);",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"title\": \"Learning API Testing\",\n    \"body\": \"Practicing POST requests with Postman\",\n    \"userId\": 1\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/posts/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST - Create Post Pract",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const post = pm.response.json();",
+                  "",
+                  "pm.test(\"Title is exactly 'My Second API Test\", function () {",
+                  "    pm.expect(post.title).to.eql(\"My Second API Test\");",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"Body is not empty\", function(){",
+                  "    pm.expect(post.body).to.not.eql(\" \") ",
+                  "",
+                  "})",
+                  "",
+                  "pm.test(\"ID is greater than 100\", function(){",
+                  "    pm.expect(post.id).to.be.above(100)",
+                  "})"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "\n{\n    \"title\": \"My Second API Test\",\n    \"body\": \"Testing another resource creation\",\n    \"userId\": 5\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/posts/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET - Get Created Post",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/posts/{{postId}}",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                "{{postId}}"
+              ]
+            }
+          },
+          "response": []
+        }
+      ],
+      "description": "# 🧠 QA Mindset\n\nWhen testing a POST request, always ask yourself:\n\n- Was the resource created?\n- Was the correct status code returned?\n- Is every field returned correctly?\n- Is an ID generated?\n- Is the response valid JSON?\n- What happens with invalid input?\n\nThese questions become second nature with practice.\n\n## Simple Comparison\n\n| GET                      | POST                          |\n| ------------------------ | ----------------------------- |\n| Read data                | Create data                   |\n| No request body          | Request body required         |\n| Safe                     | Changes server data           |\n| Usually returns `200 OK` | Usually returns `201 Created` |\n"
+    },
+    {
+      "name": "03 - PUT Requests",
+      "item": [
+        {
+          "name": "PUT - Put User",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "url": {
+              "raw": "https://jsonplaceholder.typicode.com",
+              "protocol": "https",
+              "host": [
+                "jsonplaceholder",
+                "typicode",
+                "com"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "04 - PATCH Requests",
+      "item": [
+        {
+          "name": "Patch User",
+          "request": {
+            "method": "PATCH",
+            "header": [],
+            "url": {
+              "raw": "https://jsonplaceholder.typicode.com",
+              "protocol": "https",
+              "host": [
+                "jsonplaceholder",
+                "typicode",
+                "com"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "05 - DELETE Requests",
+      "item": [
+        {
+          "name": "Delete User",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "https://jsonplaceholder.typicode.com",
+              "protocol": "https",
+              "host": [
+                "jsonplaceholder",
+                "typicode",
+                "com"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "06 - Variables",
+      "item": [
+        {
+          "name": "POST - Create Dynamic Post",
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "\n{   \n    \"FirstName\": \"{{$randomFirstName}}\",\n    \"LastName\": \"{{$randomLastName}}\",\n    \"Email\": \"{{$randomEmail}}\",\n    \"PhoneNumber\": \"{{$randomPhoneNumber}}\",\n    \"address\": \"{{$randomStreetAddress}}\",\n    \"city\": \"{{$randomCity}}\",\n    \"country\": \"{{$randomCountry}}\",\n    \"Timestamp\": \"{{$timestamp}}\",\n    \"guid\": \"{{$guid}}\",\n    \"title\": \"{{$randomJobTitle}}\",\n    \"body\": \"{{$randomLoremSentence}}\",\n    \"userId\": {{$randomInt}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/posts/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                ""
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "POST - Create Employee",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "exec": [
+                  "const randomNumber = Math.floor(Math.random() * 10000);",
+                  "const departments = ['HR', 'Finance', 'IT', 'Marketing', 'Sales'];",
+                  "const employeeDepartment = departments[Math.floor(Math.random() * departments.length)];",
+                  "",
+                  "const employeeSalary = Math.floor(Math.random()* 50000) + 30000;",
+                  "",
+                  "const employeeJoinDate = new Date().toISOString().split(\"T\") [0];",
+                  "",
+                  "const employeeId = `EMP-${randomNumber}`;",
+                  "const employeeName = `Employee-${employeeDepartment}-${randomNumber}`;",
+                  "const employeeEmail = `employee${randomNumber}@test.com`;",
+                  "// const employeeDepartment = `employeeDepartment${randomDepartment}`;",
+                  "// const employeeSalary = `employeeSalary${randomSalary}`;",
+                  "// const employeeJoinDate = `JoinDate${randomTimestamp}`;",
+                  "",
+                  "",
+                  "pm.environment.set(\"employeeId\", employeeId);",
+                  "pm.environment.set(\"employeeName\", employeeName);",
+                  "pm.environment.set(\"employeeEmail\", employeeEmail);",
+                  "pm.environment.set(\"employeeDepartment\", employeeDepartment);",
+                  "pm.environment.set(\"employeeSalary\", employeeSalary);",
+                  "pm.environment.set(\"employeeJoinDate\",employeeJoinDate);",
+                  "",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"employeeId\": \"{{employeeId}}\",\n    \"name\": \"{{employeeName}}\",\n    \"email\": \"{{employeeEmail}}\",\n    \"department\": \"{{employeeDepartment}}\",\n    \"salary\": \"{{employeeSalary}}\",\n    \"joinDate\": \"{{employeeJoinDate}}\"\n}\n\n",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{baseUrl}}/posts/",
+              "host": [
+                "{{baseUrl}}"
+              ],
+              "path": [
+                "posts",
+                ""
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "07 - Authentication",
+      "item": [
+        {
+          "name": "POST -Authentication Login",
+          "event": [
+            {
+              "listen": "prerequest",
+              "script": {
+                "exec": [
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            },
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const response = pm.response.json();",
+                  "pm.environment.set(\"accessToken\", response.accessToken);",
+                  "pm.environment.set(\"refreshToken\", response.refreshToken);",
+                  "",
+                  "pm.test(\"Status code is 200\", function(){",
+                  "    pm.response.to.have.status(200);",
+                  "})",
+                  "",
+                  "pm.test(\"Username should exist\", function(){",
+                  "    pm.expect(response.username).to.not.be.null;",
+                  "})",
+                  "",
+                  "pm.test(\"Response contains accessToken\", function(){",
+                  "    pm.expect(response.accessToken).to.not.empty;",
+                  "})",
+                  "",
+                  "pm.test(\"Response contains refresh token\", function(){",
+                  "    pm.expect(response.refreshToken).to.not.empty;",
+                  "})",
+                  "",
+                  "pm.test(\"User ID is greater than 0\",function(){",
+                  "    pm.expect(response.id).to.be.above(0);",
+                  "})",
+                  "",
+                  "pm.test(\"Access Token should be a string\", function () {",
+                  "    pm.expect(response.accessToken).to.be.a(\"string\");",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"emilys\",\n  \"password\": \"emilyspass\",\n  \"expiresInMins\": 30\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://dummyjson.com/auth/login",
+              "protocol": "https",
+              "host": [
+                "dummyjson",
+                "com"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET - Check - Access Token",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const response = pm.response.json();",
+                  "",
+                  "pm.environment.set(\"accessToken\", response.accessToken);",
+                  "pm.environment.set (\"refreshToken\", response.refreshToken);",
+                  "",
+                  "// pm.test(\"Access Token should exist\", function(){",
+                  "//     pm.expect(response.accessToken).to.exist;",
+                  "// })",
+                  "",
+                  "pm.test(\"Status is 200\", function(){",
+                  "    pm.expect(pm.response.code).to.eql(200);",
+                  "})",
+                  "",
+                  "pm.test(\"User id should exist\", function(){",
+                  "    pm.expect(response.id).to.not.eql(null);    ",
+                  "})",
+                  "",
+                  "pm.test(\"Username is not empty\", function(){",
+                  "    pm.expect(response.username).to.not.empty;    ",
+                  "})",
+                  "",
+                  "pm.test(\"Email contains '@'\", function(){",
+                  "    pm.expect(response.email).to.include('@');",
+                  "})",
+                  "",
+                  "pm.test(\"User's first name is 'Emily'\", function(){",
+                  "    pm.expect(response.firstName).to.eql('Emily');    ",
+                  "})",
+                  "",
+                  "pm.test(\"Last name should exist\", function(){",
+                  "    pm.expect(response.lastName).to.not.empty;    ",
+                  "})",
+                  "",
+                  "// const response = pm.response.json();",
+                  "",
+                  "// pm.test(\"Status code is 401\", function () {",
+                  "//     pm.response.to.have.status(401);",
+                  "//     })",
+                  "",
+                  "//     pm.test(\"Response should contains message\", function(){",
+                  "//         pm.expect(response.message).to.exist;",
+                  "//     })",
+                  "",
+                  ""
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{accessToken}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "method": "GET",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://dummyjson.com/auth/me",
+              "protocol": "https",
+              "host": [
+                "dummyjson",
+                "com"
+              ],
+              "path": [
+                "auth",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "08 - Data-Driven Testing",
+      "item": [
+        {
+          "name": "POST - Employee Registration",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "const employee = pm.response.json();",
+                  "",
+                  "pm.test(\"Status code should be 201\", function () {",
+                  "    pm.response.to.have.status(201);",
+                  "",
+                  "});",
+                  "",
+                  "pm.test(\"Employee should have an ID\", function() {",
+                  "    pm.expect(employee.id).to.not.be.null;      ",
+                  "});",
+                  "",
+                  "pm.test(\"First name should be match input\", function(){",
+                  "    pm.expect(employee.firstName).to.eql(pm.iterationData.get(\"firstName\"));",
+                  "});",
+                  "",
+                  "pm.test(\"Email should match input\", function(){",
+                  "    pm.expect(employee.email).to.eql(pm.iterationData.get(\"email\"));   ",
+                  "});"
+                ],
+                "type": "text/javascript",
+                "packages": {},
+                "requests": {}
+              }
+            }
+          ],
+          "request": {
+            "auth": {
+              "type": "noauth"
+            },
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n    \"firstName\": \"{{firstName}}\",\n    \"lastName\": \"{{lastName}}\",\n    \"age\": {{age}},\n    \"email\": \"{{email}}\"\n}\n\n// {\n//     \"firstName\": \"Emily\",\n//     \"lastName\": \"Johnson\",\n//     \"age\": 25,\n//     \"email\": \"emily@test.com\"\n// }",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "https://dummyjson.com/users/add",
+              "protocol": "https",
+              "host": [
+                "dummyjson",
+                "com"
+              ],
+              "path": [
+                "users",
+                "add"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "09 - Collection Runner",
+      "item": []
+    },
+    {
+      "name": "10 - Capstone Project",
+      "item": []
+    },
+    {
+      "name": "New Request",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "console.log (\"Trainer:\", pm.collectionVariables.get(\"trainer\"));",
+              "console.log(\"Student:\", pm.collectionVariables.get(\"executer\"));",
+              "console.log(\"Course:\", pm.collectionVariables.get(\"course\"));"
+            ],
+            "type": "text/javascript",
+            "packages": {},
+            "requests": {}
+          }
+        }
+      ],
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"employeeId\": \"{{employeeId}}\",\n    \"name\": \"{{employeeName}}\",\n    \"email\": \"{{employeeEmail}}\",\n    \"department\": \"{{employeeDepartment}}\",\n    \"salary\": \"{{employeeSalary}}\",\n    \"joinDate\": \"{{employeeJoinDate}}\"\n}\n\n"
+        },
+        "url": {
+          "raw": "{{baseUrl}}/posts/",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "posts",
+            ""
+          ]
+        }
+      },
+      "response": []
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    },
+    {
+      "listen": "test",
+      "script": {
+        "type": "text/javascript",
+        "packages": {},
+        "requests": {},
+        "exec": [
+          ""
+        ]
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "version",
+      "value": ""
+    },
+    {
+      "key": "project",
+      "value": ""
+    },
+    {
+      "key": "trainer",
+      "value": ""
+    },
+    {
+      "key": "executer",
+      "value": ""
+    },
+    {
+      "key": "course",
+      "value": ""
+    }
+  ]
+}
