@@ -74,7 +74,8 @@ API-Engineering-Lab
 - ✅ Authentication
 - ✅ Data-Driven Testing
 - ✅ Collection Runner
-- ⏳ Newman CLI
+- ✅ Newman CLI
+- ✅ HTML Reporter (`htmlextra`)
 - ⏳ Python + Pytest
 - ⏳ JMeter Performance Testing
 - ⏳ CI/CD Integration

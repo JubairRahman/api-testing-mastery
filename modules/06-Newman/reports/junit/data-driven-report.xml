@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="API Testing Mastery" tests="5" time="1.641">
+  <testsuite name="08 - Data-Driven Testing / POST - Employee Registration" id="5063d443-6a61-440d-b12c-58f82ff162a3" timestamp="2026-08-04T05:12:01.826Z" tests="4" failures="0" errors="0" time="0.328">
+    <testcase name="Status code should be 201" time="0.182" classname="08DataDrivenTestingPostEmployeeRegistration"/>
+    <testcase name="Employee should have an ID" time="0.182" classname="08DataDrivenTestingPostEmployeeRegistration"/>
+    <testcase name="First name should be match input" time="0.182" classname="08DataDrivenTestingPostEmployeeRegistration"/>
+    <testcase name="Email should match input" time="0.182" classname="08DataDrivenTestingPostEmployeeRegistration"/>
+  </testsuite>
+</testsuites>
