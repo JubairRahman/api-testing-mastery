@@ -72,8 +72,8 @@ API-Engineering-Lab
 - ✅ REST API Fundamentals
 - ✅ Variables & Environments
 - ✅ Authentication
-- ⏳ Data-Driven Testing
-- ⏳ Collection Runner
+- ✅ Data-Driven Testing
+- ✅ Collection Runner
 - ⏳ Newman CLI
 - ⏳ Python + Pytest
 - ⏳ JMeter Performance Testing
