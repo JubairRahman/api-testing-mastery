@@ -57,13 +57,34 @@ API-Engineering-Lab
 │
 ├── docs/
 ├── modules/
+│   ├── 01-fundamentals
+│   ├── 02-variables
+│   ├── 03-authentication
+│   ├── 04-data-driven-testing
+│   ├── 05-collection-runner
+│   ├── 06-newman
+│   ├── 07-pytest
+│   └── 08-jmeter
+│
 ├── postman/
 ├── projects/
-├── templates/
-├── resources/
-├── assets/
 └── journal/
 ```
+
+---
+
+# ✨ Features
+
+- ✅ Production-inspired repository structure
+- ✅ Professional documentation
+- ✅ Modular learning approach
+- ✅ Postman Collections
+- ✅ Newman CLI Automation
+- ✅ Data-Driven Testing
+- ✅ HTML / JSON / XML Reporting
+- ✅ GitHub Release Management
+- ⏳ Pytest Automation
+- ⏳ CI/CD Ready
 
 ---
 
@@ -82,6 +103,22 @@ API-Engineering-Lab
 
 ---
 
+# 🎯 Learning Philosophy
+
+This repository focuses on understanding concepts rather than memorizing commands.
+
+Each module includes:
+
+- Concepts
+- Hands-on Labs
+- Personal Notes
+- Interview Preparation
+- Best Practices
+
+## The objective is to build production-ready engineering skills through continuous practice.
+
+---
+
 # 🎯 Repository Goals
 
 - Follow API Testing Best Practices
@@ -93,9 +130,26 @@ API-Engineering-Lab
 
 ---
 
+# 💡 Skills You'll Gain
+
+- REST API Testing
+- API Automation
+- Authentication
+- Postman Scripting
+- JavaScript Assertions
+- Newman CLI
+- Data-Driven Testing
+- Reporting
+- Performance Testing
+- CI/CD Basics
+
+---
+
 # 📦 Projects
 
-Coming Soon
+Projects will be added after completing the core learning modules.
+
+Planned projects include:
 
 - Healthcare API Testing
 - Employee Management API
@@ -134,10 +188,25 @@ This project is licensed under the MIT License.
 
 ---
 
-## 👨‍💻 Author
+## ⭐ Engineering Principles
 
-**Jubair Rahman**
+This repository follows a production-inspired engineering approach:
 
-Software QA Engineer
+- Documentation First
+- Reusable Collections
+- Clean Folder Structure
+- Version Control Best Practices
+- Continuous Learning
+- Automation-Oriented Thinking
 
-Building reliable API testing practices through continuous engineering.
+> _"Good QA Engineers don't just find bugs—they build confidence in software quality."_
+
+---
+
+## About the QA
+
+# Jubair Rahman
+
+**Software Engineer (QA) | HealthTech | Passionate about testing, tools, and UI quality.**
+
+[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jubair-rahman/) [![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JubairRahman) [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/8801645763353)
